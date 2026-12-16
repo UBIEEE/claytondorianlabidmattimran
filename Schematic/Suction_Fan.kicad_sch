@@ -925,7 +925,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "3"
 			(at 90.17 90.678 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1271,7 +1271,7 @@
 				)
 			)
 		)
-		(property "Value" "4"
+		(property "Value" "3"
 			(at 100.33 72.39 90)
 			(show_name no)
 			(do_not_autoplace no)
