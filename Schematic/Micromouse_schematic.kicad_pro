@@ -669,7 +669,7 @@
         "uuid": "e8cfbda1-79d9-4550-b55f-32c3a932538d"
       }
     ],
-    "used_designators": "#PWR10,#PWR12-29,AE1,ANT1,C7-27,D5-6,FB1,L2,Q1,Q4,R14-17,SW1-2,U3,Y1-2",
+    "used_designators": "#PWR9-10,#PWR12-29,AE1,ANT1-2,C7-27,D5-7,FB1,L2,Q1,Q4-8,R14-18,SW1-2,U3-4,Y1-2",
     "variants": []
   },
   "sheets": [
@@ -696,6 +696,10 @@
     [
       "560aa1ef-a586-4774-bdcf-1d4485ad0d03",
       "Bluetooth_IC"
+    ],
+    [
+      "f2b970a4-980e-4e61-ad5d-21df50cb2b40",
+      "IMU"
     ]
   ],
   "text_variables": {},

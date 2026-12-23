@@ -2964,7 +2964,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "12pF"
+		(property "Value" "6pF"
 			(at 148.59 95.2499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3288,7 +3288,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "12pF"
+		(property "Value" "6pF"
 			(at 135.89 95.2499 0)
 			(show_name no)
 			(do_not_autoplace no)
