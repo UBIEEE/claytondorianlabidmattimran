@@ -669,7 +669,7 @@
         "uuid": "e8cfbda1-79d9-4550-b55f-32c3a932538d"
       }
     ],
-    "used_designators": "#PWR9-10,#PWR12-29,AE1,ANT1-2,C7-27,D5-7,FB1,L2,Q1,Q4-8,R14-18,SW1-2,U3-4,Y1-2",
+    "used_designators": "#PWR9-10,#PWR12-32,AE1,ANT1-2,C7-31,D5-7,DRV1-3,FB1,L2,Q1,Q4-8,R14-18,SW1-2,U3-5,Y1-2",
     "variants": []
   },
   "sheets": [
@@ -700,6 +700,10 @@
     [
       "f2b970a4-980e-4e61-ad5d-21df50cb2b40",
       "IMU"
+    ],
+    [
+      "abb764ad-0f65-4073-a34a-edafd8ca827e",
+      "Motor_Driver"
     ]
   ],
   "text_variables": {},

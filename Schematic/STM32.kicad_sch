@@ -5598,6 +5598,52 @@
 		)
 	)
 	(sheet
+		(at 25.4 135.89)
+		(size 30.48 35.56)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "abb764ad-0f65-4073-a34a-edafd8ca827e")
+		(property "Sheetname" "Motor_Driver"
+			(at 25.4 135.1784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Motor_Driver.kicad_sch"
+			(at 25.4 172.0346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Micromouse_schematic"
+				(path "/e8cfbda1-79d9-4550-b55f-32c3a932538d/d209da2d-89eb-4400-a5b6-268c82c1c760"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 226.06 93.98)
 		(size 35.56 45.72)
 		(exclude_from_sim no)
