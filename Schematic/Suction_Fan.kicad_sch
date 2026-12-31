@@ -882,27 +882,53 @@
 		)
 		(uuid "ef704805-31f1-41d6-a023-c42f02418b87")
 	)
-	(hierarchical_label "3V3_Buck_Out"
+	(global_label "3V3_Buck_Conv"
 		(shape input)
 		(at 58.42 76.2 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "4c09b4b1-0623-471a-8480-bc1b3e7ec038")
+		(uuid "59b5f8f2-3542-4323-a9d1-9aeefa03929b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 41.5749 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 	)
-	(hierarchical_label "PWM_Fan"
+	(global_label "Fan_Control"
 		(shape input)
 		(at 63.5 68.58 90)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "b45de55a-4921-40b7-8258-9a58a2c91794")
+		(uuid "a48e03ea-3ef2-41c2-9800-182059889f99")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 63.5 55.0007 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 	)
 	(symbol
 		(lib_id "Device:R")

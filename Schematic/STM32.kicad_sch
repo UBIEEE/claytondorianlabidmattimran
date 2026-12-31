@@ -2798,9 +2798,9 @@
 		)
 		(uuid "fa160f37-91b4-45b5-82af-16800e8bcf6a")
 	)
-	(global_label "Encoder_In_Right"
+	(global_label "UART_RX_Bluetooth"
 		(shape input)
-		(at 160.02 66.04 0)
+		(at 160.02 48.26 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2808,9 +2808,9 @@
 			)
 			(justify left)
 		)
-		(uuid "07403239-9a9e-45fe-b112-2b9aa26ad24e")
+		(uuid "003dfce8-a8c6-4f25-8bac-0a057bf07828")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 178.4979 66.04 0)
+			(at 180.4936 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2822,19 +2822,19 @@
 			)
 		)
 	)
-	(global_label "Encoder_In_Left"
+	(global_label "Button_3"
 		(shape input)
-		(at 119.38 86.36 180)
+		(at 160.02 127 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
-		(uuid "2c577092-81af-4769-9941-84cc29fab45a")
+		(uuid "013133c0-2c4f-402d-a166-1ec079eedc72")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 102.2325 86.36 0)
+			(at 170.6965 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2842,13 +2842,13 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 	)
-	(global_label "Motor_PWM_Right"
+	(global_label "IR_Emitter_4"
 		(shape output)
-		(at 160.02 73.66 0)
+		(at 160.02 91.44 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2856,9 +2856,9 @@
 			)
 			(justify left)
 		)
-		(uuid "74c3d346-cb2f-4412-b77e-31b8cc67f9ae")
+		(uuid "0c40176e-c8ca-45d0-be71-5142f8ffc78d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 178.6188 73.66 0)
+			(at 174.1438 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2870,7 +2870,31 @@
 			)
 		)
 	)
-	(global_label "Motor_PWM_Left"
+	(global_label "Phototransistor_2"
+		(shape input)
+		(at 160.02 60.96 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "19b6da7d-b8a9-4a0f-ae1b-7f06ababdf59")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 179.1026 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "Motor_Drive_A_Phase"
 		(shape output)
 		(at 119.38 91.44 180)
 		(fields_autoplaced yes)
@@ -2880,9 +2904,9 @@
 			)
 			(justify right)
 		)
-		(uuid "787f5e7b-895d-442b-94ab-d45e3194088d")
+		(uuid "2883688c-3477-4ce5-a13b-9ad4a0fb7672")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 102.1116 91.44 0)
+			(at 97.3944 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2894,9 +2918,9 @@
 			)
 		)
 	)
-	(global_label "Fan_PWM"
+	(global_label "Buzzer_PWM"
 		(shape output)
-		(at 160.02 127 0)
+		(at 160.02 53.34 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2904,9 +2928,9 @@
 			)
 			(justify left)
 		)
-		(uuid "8a1c5c60-5bde-4d4a-89a5-cbde9f685b82")
+		(uuid "33a4c809-71a4-4b9c-9380-7f918679b713")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 170.878 127 0)
+			(at 173.8414 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2918,9 +2942,33 @@
 			)
 		)
 	)
-	(global_label "Phototransistor_In"
+	(global_label "Phototransistor_3"
 		(shape input)
-		(at 160.02 55.88 0)
+		(at 119.38 78.74 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3972734e-9891-4411-8da3-41d55ef3fc04")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 100.2974 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "Encoder_Left_A"
+		(shape input)
+		(at 160.02 73.66 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2928,9 +2976,9 @@
 			)
 			(justify left)
 		)
-		(uuid "92c26e33-03d5-48b0-9908-7498185cf1ce")
+		(uuid "3ac2383d-1896-4e34-8db4-deebd7b6bc78")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 179.6469 55.88 0)
+			(at 176.5023 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2942,7 +2990,103 @@
 			)
 		)
 	)
-	(global_label "IR_Emitter_PWM"
+	(global_label "IR_Emitter_3"
+		(shape output)
+		(at 119.38 81.28 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4ba45070-87e2-471f-bfe8-35e3f14df789")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 105.2562 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "Battery_Reading"
+		(shape input)
+		(at 160.02 50.8 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "52d6be40-ff5d-4d31-87bf-b9a2346e4854")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 177.5908 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "Button_2"
+		(shape input)
+		(at 160.02 124.46 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "563b34da-a131-4be6-88ee-32b830eb2e1b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 170.6965 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "Encoder_Right_A"
+		(shape input)
+		(at 160.02 68.58 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "60a01d05-9f5a-4362-aff5-091d7749c5d7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 177.8327 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "Fan_Control"
 		(shape output)
 		(at 160.02 83.82 0)
 		(fields_autoplaced yes)
@@ -2952,9 +3096,393 @@
 			)
 			(justify left)
 		)
-		(uuid "d99b1366-7f24-4d26-b017-6fb73d7bee9b")
+		(uuid "6fb1f6d1-bf3a-460e-aeb3-da564c98fa39")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 177.1071 83.82 0)
+			(at 173.5993 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "Encoder_Left_B"
+		(shape input)
+		(at 160.02 71.12 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6ff756d2-bc84-4736-8804-f72995d4786f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 176.6837 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "IR_Emitter_1"
+		(shape output)
+		(at 160.02 58.42 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "80bd59cf-c84c-404b-bc79-e676525aa7d8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 174.1438 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "Encoder_Right_B"
+		(shape input)
+		(at 160.02 66.04 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "86833cd2-1a86-4343-be87-3c26602e30f5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 178.0141 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "Phototransistor_1"
+		(shape input)
+		(at 160.02 55.88 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "89cd037c-6518-497e-9104-8e569a77e324")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 179.1026 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "I2C_SDA"
+		(shape bidirectional)
+		(at 160.02 116.84 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b7a6061f-0b18-4b2e-bc02-f87a64db1a8f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 170.9235 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "UART_TX_Bluetooth"
+		(shape output)
+		(at 160.02 45.72 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b7e47f13-f36d-4a3c-9d9b-d998c5d99131")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 180.1912 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "Button_1"
+		(shape input)
+		(at 160.02 121.92 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "bb58a1c5-753d-43d1-a6a6-518c29591414")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 170.6965 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "Motor_Drive_B_Enable"
+		(shape output)
+		(at 119.38 83.82 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c825d980-2732-4915-b173-10080bf55407")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 96.5479 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "UART_RX_STLink"
+		(shape input)
+		(at 119.38 63.5 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ca3dcd00-e301-49ad-8959-9c6d11cee9c8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 101.9905 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "Motor_Drive_B_Phase"
+		(shape output)
+		(at 119.38 88.9 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "cea7ebe2-2de9-4c06-a9aa-fdd5b99a149d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 97.213 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "UART_TX_STLink"
+		(shape output)
+		(at 119.38 99.06 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d91840a9-9a19-4849-b7b1-7703c078ee47")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 102.2929 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "IR_Emitter_2"
+		(shape output)
+		(at 160.02 63.5 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d9c65f61-99a1-4cd1-b18d-c03b68d62a9d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 174.1438 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "I2C_SCL"
+		(shape output)
+		(at 160.02 114.3 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e48903d8-e2d1-4f80-8bc3-a9c1082595c8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 169.9105 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "Phototransistor_4"
+		(shape input)
+		(at 160.02 88.9 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e6f3971e-3b0d-42f6-bbea-13415c711f1d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 179.1026 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "Motor_Drive_A_Enable"
+		(shape output)
+		(at 119.38 86.36 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "eecdd948-7aec-45db-98fb-f51881eb99ee")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 96.7293 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "LED_Control"
+		(shape output)
+		(at 160.02 119.38 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f816e42f-21ae-4ade-8e72-4c3844f123a0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 173.6598 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5578,7 +6106,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "untitled.kicad_sch"
+		(property "Sheetfile" "Bluetooth_IC.kicad_sch"
 			(at 227.33 80.5946 0)
 			(show_name no)
 			(do_not_autoplace no)

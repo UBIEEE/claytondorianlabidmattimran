@@ -1036,7 +1036,7 @@
 		(uuid "791c38f8-c2b6-4755-a270-7deb2bf50f5a")
 	)
 	(rectangle
-		(start 161.29 44.45)
+		(start 157.48 44.45)
 		(end 236.22 105.41)
 		(stroke
 			(width 0)
@@ -1046,16 +1046,6 @@
 			(type none)
 		)
 		(uuid "e0c459da-6380-4943-9a0a-8bca36cdcd67")
-	)
-	(text "STM32 Digital Out (3.3V)"
-		(exclude_from_sim no)
-		(at 57.15 44.45 0)
-		(effects
-			(font
-				(size 0.889 0.889)
-			)
-		)
-		(uuid "3fc42e8c-1571-4c26-bd7a-7e300f3286d0")
 	)
 	(text "Emitters"
 		(exclude_from_sim no)
@@ -1069,36 +1059,6 @@
 			)
 		)
 		(uuid "5032f1b2-f555-4d2a-b7ae-11b932ece82a")
-	)
-	(text "STM32 Digital Out (3.3V)"
-		(exclude_from_sim no)
-		(at 56.896 77.47 0)
-		(effects
-			(font
-				(size 0.889 0.889)
-			)
-		)
-		(uuid "518d86e1-9504-4342-83b8-1cdfc140b6dc")
-	)
-	(text "STM32 Digital Out (3.3V)"
-		(exclude_from_sim no)
-		(at 56.896 60.96 0)
-		(effects
-			(font
-				(size 0.889 0.889)
-			)
-		)
-		(uuid "52bd3f88-0180-4450-ad24-8244d4343df5")
-	)
-	(text "STM32 Digital Out (3.3V)"
-		(exclude_from_sim no)
-		(at 56.388 94.234 0)
-		(effects
-			(font
-				(size 0.889 0.889)
-			)
-		)
-		(uuid "fe0bdb06-5e89-4055-8a0d-d9d0a60e0f1e")
 	)
 	(text "Receivers"
 		(exclude_from_sim no)
@@ -1740,71 +1700,245 @@
 		)
 		(uuid "fe304b23-24f0-4266-9067-0c83faf2bf23")
 	)
-	(hierarchical_label "Phototransistor_Out_2"
-		(shape output)
-		(at 212.09 68.58 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "4777de0b-1b48-4d4d-8f9e-1cc2f60725ee")
-	)
-	(hierarchical_label "Phototransistor_Out_4"
-		(shape output)
-		(at 212.09 88.9 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "8296f6c3-4c90-46c3-82c9-6cf4f1f4bc9e")
-	)
-	(hierarchical_label "3V3_Buck_Out"
+	(global_label "IR_Emitter_1"
 		(shape input)
-		(at 176.53 73.66 180)
+		(at 54.61 45.72 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "a14b0cf5-29f8-4714-9a37-70823034100d")
+		(uuid "0b7e9581-6fdd-4859-9319-df7ea78c9e07")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 40.4862 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 	)
-	(hierarchical_label "3V3_Buck_Out"
+	(global_label "3V3_Buck_Conv"
 		(shape input)
 		(at 36.83 77.47 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "a8f2029e-4d98-46f4-bd1c-f618f78b9837")
+		(uuid "2c68ba90-2b6d-48fa-9eaf-f0a26fa061ad")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 19.9849 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 	)
-	(hierarchical_label "Phototransistor_Out_3"
+	(global_label "IR_Emitter_3"
+		(shape input)
+		(at 54.61 78.74 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "46ed2d2d-2b6a-4eb3-b8d7-519f8b05fe7c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 40.4862 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "IR_Emitter_2"
+		(shape input)
+		(at 54.61 62.23 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4d336fee-9095-4e52-bb0d-5c3a3e5280da")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 40.4862 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "Phototransistor_2"
 		(shape output)
-		(at 212.09 78.74 0)
+		(at 212.09 68.58 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "bfd9156d-816d-4498-8426-2f7a90a2fa4a")
+		(uuid "6369489c-fc18-4239-b512-5cf162ae7dcc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 231.1726 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 	)
-	(hierarchical_label "Phototransistor_Out_1"
+	(global_label "3V3_Buck_Conv"
+		(shape input)
+		(at 176.53 73.66 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "962e0231-7da0-43a2-b12f-b7a0b0935f62")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 159.6849 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "Phototransistor_4"
+		(shape output)
+		(at 212.09 88.9 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9786d959-1824-4406-b7ea-065770a2ceed")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 231.1726 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "IR_Emitter_4"
+		(shape input)
+		(at 54.61 95.25 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9a3d0fc2-973c-43c4-ae2d-59c9d215d0f0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 40.4862 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "Phototransistor_1"
 		(shape output)
 		(at 212.09 58.42 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "ca770664-1346-4375-88c3-effcbfb9f515")
+		(uuid "ad1b2c43-4224-4a50-9e5f-33e20f225c86")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 231.1726 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "Phototransistor_3"
+		(shape output)
+		(at 212.09 78.74 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "fdc10003-7de0-47a7-975c-858db27f86e7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 231.1726 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 	)
 	(symbol
 		(lib_id "Device:R")

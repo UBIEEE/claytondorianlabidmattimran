@@ -1888,49 +1888,101 @@
 		)
 		(uuid "f8e93097-38fb-4b35-b3b1-d614f8105f20")
 	)
-	(hierarchical_label "7V4_Battery"
-		(shape input)
-		(at 90.17 72.39 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "2659ba7f-eed8-418a-999d-6ec3fc3bc4b7")
-	)
-	(hierarchical_label "7V4_Battery"
-		(shape input)
-		(at 172.72 107.95 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "6e40fc00-4450-4e89-9f9b-bff9199594a4")
-	)
-	(hierarchical_label "3V3_Buck_Out"
+	(global_label "3V3_Buck_Conv"
 		(shape output)
 		(at 97.79 87.63 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "b4928d71-131c-42ca-8510-a938e5b5cd82")
+		(uuid "2cf6e44f-5021-4635-8d2b-33a891acfcf2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 80.9449 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 	)
-	(hierarchical_label "3V3_Buck_Out"
+	(global_label "3V3_Buck_Conv"
 		(shape input)
 		(at 193.04 69.85 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "d170e622-452b-4d2c-8125-d95c622216a8")
+		(uuid "6c809207-4eb7-47c3-8a88-c41e7b9635cc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 209.8851 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "7V4_Battery"
+		(shape input)
+		(at 90.17 72.39 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "810e493d-13af-4433-987f-905df335cfe2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 76.651 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "7V4_Battery"
+		(shape input)
+		(at 172.72 107.95 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "95bdce22-78ab-4456-9902-827ca2ea37f6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 186.239 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 	)
 	(symbol
 		(lib_id "Device:R")
